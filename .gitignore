@@ -1,0 +1,21 @@
+# Ignore Python virtual environments
+venv/
+__pycache__/
+*.pyc
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore large wordlists (optional, but keeps repo small)
+common.txt# Ignore Python virtual environments
+venv/
+__pycache__/
+*.pyc
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore large wordlists (optional, but keeps repo small)
+common.txt
